@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KI-DM – Worum es geht</title>
+<title>KI-Spielleiter am privaten Tisch</title>
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
@@ -13,13 +13,16 @@ html{scroll-behavior:smooth}
 .toc h2{margin:0 0 .5rem;font-size:1.05rem}
 .toc ol{margin:0;padding-left:1.25rem}
 .toc li{margin:.2rem 0}
-.chapter{scroll-margin-top:1.25rem}
-.chapter h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 0.75rem}
+.toc ol ol{margin:.15rem 0 .3rem;list-style:disc}
+.chapter,.subchapter{scroll-margin-top:1.25rem}
+.chapter h2,.subchapter h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 0.75rem}
 .to-top{font-size:.85rem;font-weight:400;color:var(--muted);text-decoration:none}
 .to-top:hover{text-decoration:underline}
 .stand{color:var(--muted)}
-.note{color:var(--muted);font-size:.95rem;border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1rem;scroll-margin-top:1.25rem;max-width:70ch}
-.note p{white-space:pre-line}
+h3{font-size:1.05rem;margin-top:1.4em}
+.checklist{margin:.4rem 0 1rem;padding-left:1.25rem}
+.checklist li{margin:.15rem 0}
+.closing{margin-top:2.5rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -27,50 +30,167 @@ html{scroll-behavior:smooth}
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-header" id="top"><span class="brand">KI-DM</span></header>
 <main id="inhalt">
-<h1>Stück A — Worum es geht</h1>
-<p class="stand">Stand: Grammatikfassung 14. September 2026 (freigegeben/abgeschlossen)</p>
+<h1>KI-Spielleiter am privaten Tisch</h1>
+<p class="stand">Konzeptstand · 11. September 2026 · Keine fertige Software</p>
 <nav class="toc" id="inhaltsverzeichnis" aria-labelledby="toc-titel">
 <h2 id="toc-titel">Inhaltsverzeichnis</h2>
 <ol>
-<li><a href="#das-problem-am-tisch">Das Problem am Tisch</a></li>
-<li><a href="#was-die-anwendung-leistet">Was die Anwendung leistet</a></li>
-<li><a href="#wer-zahlt-und-wer-spielt">Wer zahlt und wer spielt</a></li>
-<li><a href="#ablauf-eines-abends">Ablauf eines Abends</a></li>
-<li><a href="#pruefung-gegen-abschnitte-abenteuer-alter-und-bezahlung">Prüfung gegen Abschnitte Abenteuer, Alter und Bezahlung</a></li>
+<li><a href="#der-nutzen-in-einem-satz">Der Nutzen in einem Satz</a></li>
+<li><a href="#1-wozu-das-produkt-da-ist">1. Wozu das Produkt da ist</a></li>
+<li><a href="#2-was-das-produkt-nicht-bietet">2. Was das Produkt nicht bietet</a></li>
+<li><a href="#3-wie-sieht-der-abend-aus">3. Wie sieht der Abend aus</a></li>
+<li><a href="#4-technik">4. Technik</a></li>
+<li><a href="#5-bezahlung">5. Bezahlung</a></li>
+<li><a href="#6-rechtliches">6. Rechtliches</a>
+<ol>
+<li><a href="#was-bereits-festgezogen-ist">Was bereits festgezogen ist</a></li>
+<li><a href="#was-noch-nacharbeit-braucht">Was noch Nacharbeit braucht</a></li>
 </ol>
-</nav>
-<section class="chapter" id="das-problem-am-tisch">
-<h2>Das Problem am Tisch <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
-<p>Eine klassische Tischrollenspielrunde braucht jemanden für die Spielleitung. Oft bedeutet das wochenlange Vorbereitung: Regeln nachschlagen, Abenteuer lesen, Figuren anlegen, Karten und Handouts bereitlegen. In der Sitzung muss dieselbe Person zugleich erzählen, über Regeln entscheiden, Nichtspielerfiguren führen, verdeckt würfeln und Material suchen. Hat niemand Zeit dafür oder will niemand diese Mehrarbeit leisten, kann die Gruppe nicht spielen. Wer die Runde leitet, kann außerdem selbst nicht als Spieler mitspielen.</p>
+</li>
+<li><a href="#7-ausblick">7. Ausblick</a></li>
+<li><a href="#8-kontrollliste">8. Kontrollliste</a>
+<ol>
+<li><a href="#produktkern">Produktkern</a></li>
+<li><a href="#abend-und-medien">Abend und Medien</a></li>
+<li><a href="#technikgrenzen">Technikgrenzen</a></li>
+<li><a href="#geld-und-schnitt">Geld und Schnitt</a></li>
+<li><a href="#recht-und-daten">Recht und Daten</a></li>
+</ol>
+</li>
+</ol></nav>
+<section class="chapter" id="der-nutzen-in-einem-satz">
+<h2>Der Nutzen in einem Satz <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Die Gruppe kann jederzeit spielen. Niemand muss wochenlang vorbereiten. Niemand muss mitten in der Szene Regeln suchen oder Material zusammensuchen. Handouts, Karten und Regelstellen stehen sofort bereit. Figuren sprechen mit eigener Stimme. Die Runde bleibt im Spiel, statt im Buch zu blättern.</p>
+<p>Die Anwendung sitzt als Spielleiter am Tisch. Sie kennt Regelwerk und Spielwelt aus den Dateien des Gastgebers. Sie erzählt Szenen, sie führt Nichtspielerfiguren und sie beschriebt die Reaktionen der Spielwelt auf die Aktionen der Spieler. Interaktion über Mikrofon, Lautsprecher und Bildschirm. Der Zustand der Gruppe wird Sessionübergreifend geloggt, um den Handlungs- und Charakterfortschritt zu tracken. Die Spieler sprechen und handeln wie in einer normalen Runde. Ihre Handys ergänzen die Interaktion zum Würfeln, für das Charakter-Management und geheime Interaktionen.</p>
 </section>
-<section class="chapter" id="was-die-anwendung-leistet">
-<h2>Was die Anwendung leistet <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
-<p>Die Anwendung übernimmt in einer privaten Runde die Spielleitung. Die Gruppe sitzt im selben Raum; die Interaktion läuft über Mikrofon, Lautsprecher und Bildschirm. Die Spieler sind über eine Smartphone-Anwendung eingebunden.</p>
-<p>Der KI-DM übernimmt die Rolle des Dungeonmasters. Ihm sind Regelwerke und Quellenbände bekannt. Er führt Nichtspielerfiguren mit individuellen Stimmen und zeigt Karten, Handouts und Porträts, ohne dass jemand im Buch blättern muss. Er behält den Überblick und merkt sich, was geschehen ist, damit die Runde an einem anderen Abend weitermachen kann.</p>
-<p>Die Anwendung arbeitet systemunabhängig. Grundsätzlich können Regelwerke aller Systeme eingelesen werden. Als Pilot dient Call of Cthulhu in der deutschen Ausgabe: damit wird getestet, und erste rechtliche Fragen werden geklärt. Das Produkt beschränkt sich damit nicht auf dieses eine System.</p>
+<section class="chapter" id="1-wozu-das-produkt-da-ist">
+<h2>1. Wozu das Produkt da ist <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Pen-and-Paper-Runden stehen und fallen mit der Spielleitung. Jemand muss die Welt kennen. Jemand muss Szenen vorbereiten. Jemand muss Regeln parat haben. Jemand muss Würfel “hinter dem Schirm” werfen. Jemand muss im richtigen Moment ein Dokument auf den Tisch legen. Fehlt diese Person, fällt der Abend aus. Sitzt sie am Tisch, trägt sie oft die ganze Vorbereitung. Selbst mitspielen kann sie dann kaum.</p>
+<p>Das Produkt übernimmt genau diese Rolle. Es leitet die Runde in gesprochener Sprache. Es beantwortet Regelfragen anhand der vorliegenden Bücher. Es verkörpert in Gesprächen die Nichtspielerfiguren. Es zeigt Karten und Handouts ohne Suchpause. Es erlaubt erinnert sich an alles, was gespielt wurde, als Erinnerungsstütze und um an einem anderen Abend weiter zu spielen.</p>
+<p>Es geht nicht darum, dass eine Maschine irgendwie erzählen kann. Der Mehrwert ist, dass die Gruppe spielt, wann sie will. Zwischen Handlung und Material liegt weniger Reibung als bei einem Menschen, der gleichzeitig nachschlägt, ausdruckt und erzählt. Hinzu kommt die erhöhte Immersion durch verkörperte NPCs, Hintergrund-Sounds und dynamischen Anpassungen auch an abwegige Entscheidungen.</p>
+<p>Andere Lösungen decken Teile davon ab. Aber sie sitzen nicht mit am Tisch. Virtual Table Tops sind stark bei Karten und Würfeln. Sie ersetzen die Spielleitung nicht. Reine Chat-KIs kennen selten das konkrete Buch der Gruppe. Sie liefern oft keine Fundstelle. Online-KI-Spielleiter rechnen meist mit Browser oder Discord. Regelwerke liegen dort irgendwo in der Cloud.</p>
+<p>Dieses Konzept ist für Menschen gedacht, die in einem Raum sitzen. Sie behalten ihre gekauften oder selbst geschriebenen Quellen. Sie wollen einen Spielleiter, der sich auf genau diese Quellen stützt, egal ob Hintergründe, Grundgregeln oder ganze Kampagnen.</p>
+<p>Der Rahmen ist bewusst klein. Alles spielt sich beim Gastgeber zu Hause ab. Auf seinem Rechner läuft die Anwendung. Daran hängen Mikrofon, Lautsprecher und ein großer Bildschirm. Die Spieler bringen ihr Smartphone mit. Der Gastgeber lädt sie zu einer Gruppe ein für die sie einen Charakter importieren. Wer keine Einladung und keine App hat, darf zuschauen. Er gilt nicht als Mitspieler. Bezahlen tut nur der Gastgeber.<br>Über die App wird das Stimmprofil der Spieler aufgenommen, damit der KI-MD diese am Tisch an der Stimme erkennt.</p>
+<p>In der ersten Ausbaustufe ist das erste Spiel Call of Cthulhu in der deutschen Ausgabe. Später sollen andere Systeme dieselbe Engine nutzen können.</p>
 </section>
-<section class="chapter" id="wer-zahlt-und-wer-spielt">
-<h2>Wer zahlt und wer spielt <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
-<p>Bezahlen tut nur der Lizenznehmer. Er besitzt und bezahlt die volle Anwendung und verwaltet darin Gruppen. Wenn er Spieler einlädt, handelt er als Gastgeber.</p>
-<p>Spieler haben eine App auf dem Smartphone. Dort liegt das Spielerkonto mit Einladungen und den dazugehörigen Charakteren. Das Stimmprofil hängt am Spielerkonto und gilt für alle Gruppen dieses Menschen. Der Gastgeber lädt über den App-Account ein. Eine Einladung gilt für genau einen Charakter; stirbt der Charakter, braucht es eine neue Einladung.</p>
-<p>Lizenznehmer-Konto und Spielerkonto sind zwei unabhängige Accounts. Sie greifen nicht ineinander und begegnen sich nur über Einladungen. Wer als Lizenznehmer selbst mitspielen will, nutzt dafür ein eigenes Spielerkonto.</p>
+<section class="chapter" id="2-was-das-produkt-nicht-bietet">
+<h2>2. Was das Produkt nicht bietet <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Es verkauft keine Regelwerke. Es betreibt keinen Marktplatz für Verlagsinhalte.</p>
+<p>Es trainiert keine allgemeinen Sprachmodelle mit den Büchern der Kunden.</p>
+<p>Es legt beim Anbieter keine eigene Sammlung der Originaldateien an.</p>
+<p>Es ist in der ersten Ausbaustufe kein Spiel über das Internet. Bild und Sprache über Dienste wie Discord können später dazukommen. Die Lösung läuft auf dem Rechner des Gastgebers.</p>
+<p>Es ist kein vollständiges Virtual Tabletop. Karte und Bildschirm helfen am Tisch. Sie ersetzen keine Plattform, deren Kern digitale Online-Tische sind.</p>
+<p>Dieses Papier beschreibt ein Konzept. Es gibt noch keine auslieferbare Anwendung.</p>
 </section>
-<section class="chapter" id="ablauf-eines-abends">
-<h2>Ablauf eines Abends <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
-<p>Vor dem Abend sind die Einladungen erledigt; jeder Spieler hat über die App einen Charakter. Regelwerke und Quellenbände sind dem KI-DM bekannt. Am Tisch stehen ein Rechner mit Bildschirm, Mikrofon und Lautsprecher; die Spieler sind über die Smartphone-Anwendung eingebunden.</p>
-<p>Während der Sitzung spricht der KI-DM. Auf dem großen Bildschirm liegen Ort, Handout, Karte und das Porträt der sprechenden Figur. Auf dem Smartphone liegen Charakterbogen, geheime Hinweise und die Würfelfunktion. Der KI-DM fällt den Spielern nicht ins Wort; will er fortfahren, gibt er ein kurzes Zeichen. Die Spieler beschreiben Absichten, die Anwendung schlägt Umsetzungen vor, und nach Bestätigung oder Widerspruch setzt der KI-DM. Was bestätigt ist, gilt — es gibt kein Zurückspulen. Stummschalten der Stimme ändert den Spielstand nicht.</p>
-<p>Am Ende des Abends wird das Sitzungsprotokoll an das Gruppenprotokoll angehängt. Nichts wird überschrieben. Die Runde kann an einem anderen Abend anschließen.</p>
+<section class="chapter" id="3-wie-sieht-der-abend-aus">
+<h2>3. Wie sieht der Abend aus <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Der Gastgeber besitzt die digitalen Regel- und Quellenbände. In der Regel sind das PDFs. Sonst sind es selbst geschriebene Textdateien. Diese werden von Produkt analysiert, gemapt und indexiert. </p>
+<p>Für ein Abenteuer muss dieses auch schriftlich vorliegen. Eine Session wird eröffnet und die Teilnehmer eingeladen. Vor dem ersten Spielabend in diesem Abenteuer wird dieses auch von der Anwendung analysiert, gemapt und indexiert (falls nicht bereits geschehen).</p>
+<p>Die Anwendung liest die Bände. Sie merkt sich Struktur, Ablauf, Hintergründe, Akteure und Story-Hooks für genau dieses Abenteuer. Dazu gehören Stimmen und Porträts der Figuren. Dazu gehören Bilder der Orte. Fehlt etwas in den Dateien, wird es aus der Beschreibung erzeugt.</p>
+<p>Dann sitzt die Gruppe im Raum. Der KI-Spielleiter spricht. Die Spieler sagen, was ihre Figuren tun. Interaktion, wie mit einem DM.</p>
+<p>In einer Ermittlungsszene durchsucht jemand ein Arbeitszimmer. Die Anwendung holt Beschreibung und Handout auf den Bildschirm. Sie erzählt, was der Charakter sieht. Muss geprüft werden, ob ihm eine versteckte Schublade auffällt, würfelt sie verdeckt. Der Spieler hört nur, was in der Welt passiert. Zum Beispiel, dass ihm nichts Besonderes auffällt. Er erfährt nicht, ob dort nichts war oder die Probe misslang.</p>
+<p>Ein Gespräch mit einer Wirtin oder einem Zeugen wechselt Stimme und Porträt. Mehrere Figuren können nacheinander sprechen. Ein Stimmengewirr im Gastraum kann als Hintergrund eingespielt werden. Es ist kein Durcheinanderreden über die Spieler hinweg. Der KI-DM wartet, bis eine Spieler-Äußerung zu Ende ist. Er fällt niemandem ins Wort. Will er fortfahren, gibt er ein kurzes Zeichen. Zum Beispiel ein Räuspern.</p>
+<p>Gerät die Gruppe in eine Verfolgung oder einen Kampf, erscheint eine Karte. Die Spieler beschreiben ihre Handlung in eigenen Worten. Die Anwendung sagt, wie sie das auf der Karte umsetzen würde. Der Spieler bestätigt oder widerspricht. Danach setzt der Spielleiter den Zug. Was bestätigt ist, gilt. </p>
+<p>Hausregeln können von der Gruppe im Dialog mit dem KI-DM die Systemregen überschreiben. Danach hält sich dieser daran.</p>
+<p>Auf dem großen Bildschirm liegen die öffentlichen Dinge. Ort, Handout, Karte, sprechende Figur. Auf dem Handy des Spielers liegen Charakterbogen, persönliche Hinweise und Würfel, die nur er sehen soll. Ausgewiesene Handouts dürfen zusätzlich gedruckt werden. </p>
+<p>In einem Spielerkonto können mehrere Gruppen-Invites parallel laufen. Zu jedem gibt es einen Charakter mit den dazu gehörenden Logs. Das Stimmmuster des Spielers gilt für alle Gruppen.</p>
 </section>
-<section class="chapter" id="pruefung-gegen-abschnitte-abenteuer-alter-und-bezahlung">
-<h2>Prüfung gegen Abschnitte Abenteuer, Alter und Bezahlung <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
-<p>Kein Widerspruch gefunden.</p>
+<section class="chapter" id="4-technik">
+<h2>4. Technik <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Die Originaldateien liegen nur in einem Ordner auf dem Rechner des Gastgebers. Die Anwendung darf diesen Ordner lesen. Sie legt die Bücher nicht in ein eigenes Archiv. Sie schickt sie nicht vollständig an einen Server.</p>
+<p>Jedes System (DSA, DnD etc.)  hat einen eigenen Container mit den Regelmappings. In diesem gibt es für jedes Abenteuer (oder jede Kampagne) einen eigenen Arbeitsbereich. Darin stehen nur Mapping, Session Logs und kurze Fundstellen. Jedes Mapping hängt an der konkreten Datei. Wird die Datei entfernt oder geändert, verfallen die Mappings. Endet die Kampagne, wird der gesamte Arbeitsbereich gelöscht. Was bleibt, ist das Protokoll des Spielgeschehens. Der Text der Bücher bleibt nicht.</p>
+<p>Stimmen der Leitung und der Nichtspielerfiguren entstehen beim Einlesen. Die Anwendung erzeugt ein Sprachmuster. Dazu gehören Lage, Tempo, Dialekt und ein kurzes Klangbeispiel. Es wird kein langes Hörbuch gespeichert. Gesprochen wird später live aus diesem Muster. Gesprochen wird, was der Spielleiter selbst formuliert hat. Es werden keine Kapitel vorgelesen. Bilder aus den Bänden werden erst geholt, wenn die Szene sie braucht. Mit der Kampagne werden sie wieder verworfen.</p>
+<p>Am Hostgerät genügt ein aktueller Mittelklasse-Laptop. Dazu Mikrofon, Lautsprecher und Bildschirm. Die Spieler-App läuft auf dem Smartphone im lokalen Netz. Das verwendete Spielsystem ist nicht relevant, da jedes neu gemappt werden muss.</p>
 </section>
-<aside class="note" id="hinweis">
-<p>Hinweis: In Stück A steht an einigen Stellen noch „Nichtspielerfiguren“ und „Systeme“.
-Die später festgelegten Formulierungsregeln verlangen „Nichtspielercharakter/NSC“
-und „Rollenspielsystem“. Bei der Zusammenführung in Stück E angleichen.</p>
-<p><a class="to-top" href="#inhaltsverzeichnis">nach oben</a></p>
-</aside>
+<section class="chapter" id="5-bezahlung">
+<h2>5. Bezahlung <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Es gibt zwei Wege zur vollen Nutzung. Beide sind ohne Werbung. Beide bieten denselben Funktionsumfang.</p>
+<p>Der eine Weg beginnt mit dem Kauf der Anwendung. Danach zahlt der Gastgeber nur noch den tatsächlichen Verbrauch von Textmodell und Stimme. Dazu kommt ein Aufschlag von fünfzig Prozent.</p>
+<p>Der andere Weg verlangt keinen Kauf der Anwendung. Er verlangt nur ein Benutzerkonto. Die laufende Stunde kostet dort spürbar mehr. Dieser Weg ist zum Ausprobieren gedacht. Er ist keine dauerhaft günstigere Alternative.</p>
+<p>Abgerechnet wird die Zeit, in der vorbereitet und geleitet wird. Dazu gehören das Einlesen der Bände und das Anlegen fehlender Bilder und Stimmen. Dazu gehört der Abend selbst. Beim Kauf ist das Mapping des ersten Systems enthalten.</p>
+<p>Eventuell kann es 2 Tiers geben. Einfache Sprachausgabe mit einer schlichten Erzählerstimme und eine, die überzeugend unterschiedliche Stimmen mit Dialekten und Sprachmustern verwenden kann. Diese Tiers unterscheiden sich im Preis pro Stunde.</p>
+<p>Genaue Eurobeträge stehen noch nicht fest. Als Größenordnung gelten wenige Euro pro Stunde in der höheren Sprachqualität. Das gilt, sobald die Anwendung gekauft ist.</p>
+</section>
+<section class="chapter" id="6-rechtliches">
+<h2>6. Rechtliches <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<section class="subchapter" id="was-bereits-festgezogen-ist">
+<h3>Was bereits festgezogen ist <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<p>Die Anwendung darf die Dateien des Gastgebers nur verwenden, um genau seine Kampagne zu leiten. Die Originale bleiben in seinem Ordner. Abgeleitete Arbeitsdaten gelten nur für diese Kampagne. Danach werden sie gelöscht. Mitspieler erhalten die Bücher nicht.</p>
+<p>Der Anbieter darf die Bücher nicht als eigene Bibliothek führen. Er darf sie nicht zum Training allgemeiner Modelle nutzen. Es gibt keine Ablage der Originaldateien beim Anbieter. Es gibt ein vertragliches Trainingsverbot. An die Cloud gehen nur kurze, begrenzte Fundstellen.</p>
+<p>Ein gekauftes Abenteuer darf nur geleitet werden, wenn die Gruppe genau dieses Abenteuer spielt. Das System kann eigene Szenarien entwerfen, die in der zugrunde liegenden Spielwelt funktionieren. Aber es dürfen keine umgeschriebenen existierende Geschichten sein. Der KI-DM spricht in eigenen Worten und liest keine langen Originalpassagen vor.</p>
+<p>Gedruckt wird nur, was das jeweilige Werk als Handout vorsieht. Sonst bleibt die Anzeige auf Bildschirm und Handy.</p>
+<p>Am Tisch sitzen nach Vertrag keine Minderjährigen. Der Gastgeber sagt das zu und bestätigt dies. Ein restriktiverer Modus für unter achtzehn-jährige ist technisch vorgesehen.</p>
+<p>Stimmen der Spieler dienen nur dazu, am Tisch zu erkennen, wer spricht. Gespeichert werden diese nur so lange, wie es nötig ist (der Spieler Account aktiv ist). Alle sechs Monate muss bestätigt werden, dass die Daten behalten werden dürfen. Ohne Bestätigung per App werden diese gelöscht. Bei Widerruf wird auch gelöscht. Sechs Wochen nach einer Sperre durch den Gastgeber (Invite-revoke) wird gelöscht.</p>
+</section>
+<section class="subchapter" id="was-noch-nacharbeit-braucht">
+<h3>Was noch Nacharbeit braucht <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<p>Ob Fundstellen und kurze Cloud-Anfragen in Deutschland und der EU als erlaubte Nutzung der eigenen Datei gelten, ist nicht entschieden. Bisher bleiben die Originale beim Nutzer. Die Mengen sind begrenzt. Arbeitsdaten sterben mit dem Abschluss einer Kampagne. Offen ist die Bewertung durch einen Anwalt. Offen ist das Risiko je nach Verlag.</p>
+<p>Ob das Stimmprofil als biometrisches Datum gilt, ist nicht entschieden. <br>Ob vor dem Marktgang eine Datenschutz-Folgenabschätzung nötig ist, ist nicht entschieden. Bisher gibt es kurze Fristen und eine enge Zweckbindung. Offen sind Einordnung und Dokumentation.</p>
+<p>Verträge mit den Anbietern von Sprache und Stimme sind noch nicht geschlossen. Dazu gehören Auftragsverarbeitung, Speicherort und Trainingsverbot. Offen sind die konkrete Anbieterwahl und die Prüfung der Bedingungen.</p>
+</section>
+</section>
+<section class="chapter" id="7-ausblick">
+<h2>7. Ausblick <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Zuerst soll eine Gruppe in einem Raum Call of Cthulhu spielen können. Danach können weitere Systeme denselben Kern nutzen. Jedes System bleibt für sich. Geplant sind unter anderem Dungeons and Dragons, Das Schwarze Auge, Splittermond, Shadowrun, World of Darkness, Fabula Ultima, Cyberpunk, Fate und seine Ableger, Degenesis, Savage Worlds, Shadowark, Coriolis und BattleTech.</p>
+<p>Spiel über das Internet ist kein Teil der ersten Ausbaustufe. Wenn es später kommt, bleibt die Leitung auf dem Rechner des Gastgebers. Der KI-DM wäre nur ein weiterer Nutzer in zB Discord.</p>
+<p>Der nächste Schritt nach diesem Kurz-Konzept ist keine Programmierung. Zuerst kommen die rechtliche Prüfung und vollständiges Konzept, dass alle Fragen technischer, prozessualer und rechtlicher Natur beantwortet. Erst danach lohnt sich die Entwicklung.</p>
+</section>
+<section class="chapter" id="8-kontrollliste">
+<h2>8. Kontrollliste <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h2>
+<p>Interne Prüfung gegen die Quellnotiz.</p>
+<section class="subchapter" id="produktkern">
+<h3>Produktkern <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<ul class="checklist">
+<li>Lokaler Rechner, Stimme, Regeln, Karte, Figuren</li>
+<li>Originale nur im Ordner des Nutzers</li>
+<li>Arbeitsbereich je Kampagne, danach Löschen</li>
+<li>Kein Zurücknehmen nach Bestätigung</li>
+<li>Zahler ist der Gastgeber. Einladung zum Charakter. Gast ist Beobachter</li>
+</ul>
+</section>
+<section class="subchapter" id="abend-und-medien">
+<h3>Abend und Medien <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<ul class="checklist">
+<li>Vorschlag, Bestätigung, dann setzt der Spielleiter</li>
+<li>Verdeckte Würfe</li>
+<li>Stimmprofile. Kein Ins-Wort-Fallen</li>
+<li>Porträt, Handout, lebende Karte</li>
+<li>Bogen aus PDF oder einmaligem Foto. Das Foto wird nicht dauerhaft behalten</li>
+</ul>
+</section>
+<section class="subchapter" id="technikgrenzen">
+<h3>Technikgrenzen <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<ul class="checklist">
+<li>Bindung an die Quelldatei</li>
+<li>Kein Wissen über Kampagnen hinweg</li>
+<li>Cloud nur mit kurzen Fundstellen und Mengengrenze</li>
+<li>Ähnlichkeitsprüfung. Keine Rohantworten im Archiv</li>
+<li>Kein Export der Werke. Spieler ohne Quelldateien</li>
+<li>Protokolle nur zum Spielstand. Nur anhängen</li>
+</ul>
+</section>
+<section class="subchapter" id="geld-und-schnitt">
+<h3>Geld und Schnitt <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<ul class="checklist">
+<li>Kauf der Anwendung plus Verbrauch und Aufschlag. Testkonto teurer</li>
+<li>Überzeugende Stimme als Qualitätskern</li>
+<li>Arbeitsbereich ist keine Verkaufseinheit</li>
+<li>Erste Stufe Call of Cthulhu. Internet später</li>
+<li>Sprache aus der Cloud. Kein Pflichtmodell auf dem Laptop</li>
+</ul>
+</section>
+<section class="subchapter" id="recht-und-daten">
+<h3>Recht und Daten <a class="to-top" href="#inhaltsverzeichnis">nach oben</a></h3>
+<ul class="checklist">
+<li>Keine Rechteprüfung durch uns. Zusage des Kunden</li>
+<li>Modul leiten und eigene Kampagne in der Welt sind getrennt</li>
+<li>Grauzone benannt, nicht wegdefiniert</li>
+<li>Stimme mit Fristen. Biometrie und Datenschutzfolge offen</li>
+<li>Keine Minderjährigen vertraglich. Eigener Modus möglich</li>
+</ul>
+<p class="closing">Dieses Dokument fasst den Konzeptstand vom 11. September 2026 zusammen. Es begründet keine Lizenz. Es begründet keine Preiszusage. Es ist kein fertiges Produkt. Abweichungen gelten erst, wenn die Quellnotiz geändert wird.</p>
+</section>
+</section>
 </main>
 <footer class="site-footer"><nav aria-label="Rechtliches"><ul><li><a href="../">Startseite</a></li><li><a href="../impressum/">Impressum</a></li><li><a href="../datenschutz/">Datenschutz</a></li></ul></nav></footer>
 </body>
